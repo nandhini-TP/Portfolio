@@ -1,552 +1,738 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-theme="light">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Nandhini T | Full Stack Python Developer & BCA Student Portfolio. Showcase of skills in Java, Python, and SQL databases.">
-    
-    <title>Nandhini T | Portfolio</title>
-    
-    <!-- Google Fonts -->
+    <meta name="description" content="Nandhini T - Python Developer Portfolio">
+    <meta name="theme-color" content="#f7f8fc">
+
+    <title>Nandhini T | Python Developer</title>
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    
-    <!-- Stylesheets -->
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
     <link rel="stylesheet" href="style.css">
-    
-    <!-- Scripts -->
     <script defer src="script.js"></script>
 </head>
+
 <body>
 
-    <!-- Background Grid & Glowing Spots -->
-    <div class="bg-grid"></div>
-    <div class="glow-orb orb-1"></div>
-    <div class="glow-orb orb-2"></div>
+    <div class="page-background"></div>
 
-    <!-- Navigation Header -->
-    <header>
-        <nav class="navbar" id="navbar">
+    <!-- HEADER -->
+
+    <header class="site-header">
+        <nav class="navbar container">
+
             
-            <h2 class="logo">Nandhini<span></span></h2>
 
-            <div class="nav-container">
-                <div class="nav-links">
-                    <a href="#home" class="active">Home</a>
-                    <a href="#about">About</a>
-                    <a href="#education">Education</a>
-                    <a href="#skills">Skills</a>
-                    <a href="#experience">Project</a>
-                    <a href="#contact">Contact</a>
-                    <a href="#" id="nav-resume-link" class="nav-resume-link">Resume</a>
+            <button class="mobile-menu-btn" id="mobile-menu-btn"
+                    aria-label="Open navigation menu"
+                    aria-expanded="false"
+                    aria-controls="nav-links">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <div class="nav-links" id="nav-links">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#education" class="nav-link">Education</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+
+            <div class="header-actions">
+
+                <div class="theme-switcher">
+                    <button class="theme-option active"
+                            type="button"
+                            data-theme-choice="light"
+                            title="Light Theme">☀</button>
+
+                    <button class="theme-option"
+                            type="button"
+                            data-theme-choice="dark"
+                            title="Dark Theme">☾</button>
                 </div>
-
-                <div class="nav-actions">
-                    <button id="theme-toggle" class="theme-btn" aria-label="Toggle theme">☀️</button>
-                    <button id="nav-resume-btn" class="btn header-resume-btn">Resume</button>
                     
-                    <button id="mobile-menu-btn" class="mobile-menu-btn" aria-expanded="false" aria-label="Toggle menu">
-                        <span class="bar"></span>
-                        <span class="bar"></span>
-                        <span class="bar"></span>
-                    </button>
-                </div>
+
+                <a class="button button-small"
+                   href="assets/Nandhini_T_Resume.pdf"
+                   download>
+                    Download CV ↓
+                </a>
+
             </div>
         </nav>
     </header>
 
-    <!-- Home (Hero) Section -->
-    <section id="home" class="home">
-        <div class="home-content">
-            <div class="badge">
-                <span class="badge-dot"></span> Available for Opportunities
-            </div>
 
-            <p class="greeting">Hello, I'm</p>
-            <h1>Nandhini T</h1>
-            <h2 class="subtitle">
-                BCA Student & <span class="typing-text">Full Stack Python Developer</span><span class="cursor-blink">|</span>
-            </h2>
+    <main>
 
-            <p class="description">
-                A motivated Computer Applications student passionate about learning, building responsive web applications, designing relational databases, and expanding my expertise as a software developer.
-            </p>
+        <!-- HOME SECTION -->
 
-            <div class="buttons">
-                <a href="#contact" class="btn">Get in Touch</a>
-                <a href="#experience" class="btn second-btn">Project</a>
-                <button id="hero-resume-btn" class="btn second-btn hero-resume-btn">
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 4px; vertical-align: middle;"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
-                    <span>Resume</span>
-                </button>
-            </div>
-        </div>
+        <section class="hero section" id="home">
 
-        <div class="profile-card">
-            <div class="profile-avatar-container">
-                <div class="profile-glow"></div>
-                <div class="profile-circle">
-                    NT
-                </div>
-            </div>
-            <h3>Full Stack Python</h3>
-            <p class="card-role">Currently Pursuing Training</p>
-            <div class="status-badge">
-                <span class="pulse-dot"></span> Active Student Developer
-            </div>
-        </div>
-    </section>
+            <div class="container hero-layout">
 
-    <!-- About Section -->
-    <section id="about" class="section">
-        <p class="section-subtitle">About Me</p>
-        <h2 class="section-title">Who I Am</h2>
+                <div class="hero-content">
 
-        <div class="about-grid">
-            <div class="about-box">
-                <p>
-                    I am Nandhini T, currently pursuing a Bachelor of Computer Applications (BCA) at <strong>A.V.C. College (Autonomous)</strong> from 2023 to 2026.
-                </p>
-                <p>
-                    Alongside my university education, I am undergoing comprehensive <strong>Full Stack Python Development</strong> training. I am highly focused on mastering web backend frameworks, writing scalable database schemas, and crafting intuitive user interfaces.
-                </p>
-                <p>
-                    My goal is to secure a software engineering role where I can apply my programming skills, deliver clean code, continuously learn modern frameworks, and grow with integrity.
-                </p>
-            </div>
+                    <p class="eyebrow">
+                        <span class="status-dot"></span>
+                        OPEN TO OPPORTUNITIES
+                    </p>
 
-            <div class="pillars-container">
-                <div class="pillar-card">
-                    <div class="pillar-icon">🎯</div>
-                    <h3>Continuous Growth</h3>
-                    <p>Eager to learn new tools, methodologies, and engineering concepts.</p>
-                </div>
-                <div class="pillar-card">
-                    <div class="pillar-icon">💎</div>
-                    <h3>High Integrity</h3>
-                    <p>Working with dedication, accountability, and strong work ethics.</p>
-                </div>
-            </div>
-        </div>
-    </section>
+                    <p class="hero-greeting">Hello, I'm</p>
 
-    <!-- Education Section -->
-    <section id="education" class="section education">
-        <p class="section-subtitle">My Journey</p>
-        <h2 class="section-title">Education</h2>
+                    <h1>Nandhini <span>T.</span></h1>
 
-        <div class="timeline">
-            <!-- Timeline Item 1 -->
-            <div class="timeline-item">
-                <div class="timeline-dot"></div>
-                <div class="timeline-content">
-                    <span class="timeline-date">2023 – 2026</span>
-                    <h3>Bachelor of Computer Applications (BCA)</h3>
-                    <p class="timeline-school">A.V.C. College (Autonomous)</p>
-                    <p class="timeline-desc">Specializing in database design, object-oriented concepts, and basic systems programming.</p>
-                </div>
-            </div>
+                    <h2>Python Full Stack Developer</h2>
 
-            <!-- Timeline Item 2 -->
-            <div class="timeline-item">
-                <div class="timeline-dot"></div>
-                <div class="timeline-content">
-                    <span class="timeline-date">2022 – 2023</span>
-                    <h3>HSC (Higher Secondary Certificate)</h3>
-                    <p class="timeline-school">Kalaimahal Metric Hr. Sec. School</p>
-                    <div class="timeline-grade">Score: <strong>80%</strong></div>
-                </div>
-            </div>
+                    <p class="hero-description">
+                        Building meaningful digital experiences through Python, Django, and modern web technologies. 
+                        Passionate about turning ideas into practical, user-friendly web applications.
+                    </p>
 
-            <!-- Timeline Item 3 -->
-            <div class="timeline-item">
-                <div class="timeline-dot"></div>
-                <div class="timeline-content">
-                    <span class="timeline-date">2020 – 2021</span>
-                    <h3>SSLC (Secondary School Leaving Certificate)</h3>
-                    <p class="timeline-school">Kalaimahal Metric Hr. Sec. School</p>
-                </div>
-            </div>
-        </div>
-    </section>
+                    <div class="hero-actions">
 
-    <!-- Skills Section -->
-    <section id="skills" class="section">
-        <p class="section-subtitle">What I Know</p>
-        <h2 class="section-title">Technical Skills</h2>
+                        <a class="button" href="#projects">
+                            Explore My Projects ↗
+                        </a>
 
-        <div class="skills-grid">
-            <!-- Programming -->
-            <div class="skill-category">
-                <div class="category-header">
-                    <span class="category-icon">💻</span>
-                    <h3>Programming</h3>
-                </div>
-                <div class="skill-items">
-                    <div class="skill-tag">Python</div>
-                    <div class="skill-tag">Java</div>
-                    <div class="skill-tag">C</div>
-                </div>
-            </div>
+                        <a class="button button-outline" href="#contact">
+                            Get in Touch
+                        </a>
 
-            <!-- Database -->
-            <div class="skill-category">
-                <div class="category-header">
-                    <span class="category-icon">📂</span>
-                    <h3>Database Systems</h3>
-                </div>
-                <div class="skill-items">
-                    <div class="skill-tag">SQL</div>
-                    <div class="skill-tag">MySQL</div>
-                </div>
-            </div>
-
-            <!-- Operating Systems -->
-            <div class="skill-category">
-                <div class="category-header">
-                    <span class="category-icon">⚙️</span>
-                    <h3>Operating Systems</h3>
-                </div>
-                <div class="skill-items">
-                    <div class="skill-tag">Ubuntu Linux</div>
-                    <div class="skill-tag">Microsoft Windows</div>
-                </div>
-            </div>
-
-            <!-- Learning -->
-            <div class="skill-category learning">
-                <div class="category-header">
-                    <span class="category-icon">🚀</span>
-                    <h3>Currently Deepening</h3>
-                </div>
-                <div class="skill-items">
-                    <div class="skill-tag active">Full Stack Python</div>
-                    <div class="skill-tag active">JDBC / Databases</div>
-                    <div class="skill-tag active">Responsive Web UI</div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Experience & Projects Section -->
-    <section id="experience" class="section experience">
-        <p class="section-subtitle">My Portfolio</p>
-        <h2 class="section-title">Experience & Projects</h2>
-
-        <!-- Internship Card -->
-        <div class="experience-card">
-            <div class="exp-header">
-                <div class="exp-title-group">
-                    <h3>Java Developer Intern</h3>
-                    <p class="exp-company">Integrity Solutions, Chennai</p>
-                </div>
-                <span class="exp-badge">Internship</span>
-            </div>
-            
-            <ul class="exp-list">
-                <li>Designed relational database schemas and wrote optimized SQL queries in MySQL.</li>
-                <li>Successfully integrated Java backend systems with MySQL databases using JDBC.</li>
-                <li>Architected and built a mini Employee Record Management System.</li>
-                <li>Tested, debugged, and documented system workflows.</li>
-            </ul>
-        </div>
-
-        <!-- Project Subtitle -->
-        <h3 class="subsection-title">Academic & Self Projects</h3>
-
-        <!-- Filter Controls -->
-        <div class="filter-controls">
-            <button class="filter-btn active" data-filter="all">All Projects</button>
-            <button class="filter-btn" data-filter="java">Java / Database</button>
-            <button class="filter-btn" data-filter="python">Python</button>
-        </div>
-
-        <div class="projects-grid">
-            <!-- Project 1 -->
-            <div class="project-card" data-category="java">
-                <div class="project-card-glow"></div>
-                <span class="project-tag">Java + SQL</span>
-                <h3>Employee Record Management</h3>
-                <p>Designed a local Java application using JDBC connection wrappers to carry out CRUD operations on MySQL databases. Includes a secure terminal UI.</p>
-                <div class="project-links">
-                    <span class="project-link-mock">Internship Project</span>
-                </div>
-            </div>
-
-            <!-- Project 2 -->
-            <div class="project-card" data-category="python">
-                <div class="project-card-glow"></div>
-                <span class="project-tag">Python Utility</span>
-                <h3>CLI File Organizer & Parser</h3>
-                <p>Created an automated script in Python that classifies system files by mime-type and parses log data to output structured CSV summaries.</p>
-                <div class="project-links">
-                    <span class="project-link-mock">Academic Project</span>
-                </div>
-            </div>
-
-            <!-- Project 3 -->
-            <div class="project-card" data-category="python">
-                <div class="project-card-glow"></div>
-                <span class="project-tag">Full Stack Development</span>
-                <h3>SQL Schema Architect</h3>
-                <p>Designed database scripts containing complex table joins, constraints, triggers, and indices inside MySQL, optimized for quick application performance.</p>
-                <div class="project-links">
-                    <span class="project-link-mock">Database Design</span>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Personal Skills & Languages Section -->
-    <section class="section">
-        <p class="section-subtitle">More About Me</p>
-        <h2 class="section-title">Personal Skills & Languages</h2>
-
-        <div class="personal-grid">
-            <div class="personal-card">
-                <h3>Personal Attributes</h3>
-                <div class="badge-container">
-                    <span class="personal-badge">Adaptability</span>
-                    <span class="personal-badge">Team Collaboration</span>
-                    <span class="personal-badge">Analytical Decision Making</span>
-                    <span class="personal-badge">Self-Motivated</span>
-                </div>
-            </div>
-
-            <div class="personal-card">
-                <h3>Languages</h3>
-                <div class="languages-container">
-                    <div class="lang-item">
-                        <div class="lang-info">
-                            <span>Tamil</span>
-                            <span>Native</span>
-                        </div>
-                        <div class="progress-bar-container">
-                            <div class="progress-bar" style="width: 100%;"></div>
-                        </div>
                     </div>
 
-                    <div class="lang-item">
-                        <div class="lang-info">
-                            <span>English</span>
-                            <span>Professional</span>
-                        </div>
-                        <div class="progress-bar-container">
-                            <div class="progress-bar" style="width: 85%;"></div>
-                        </div>
+                    <div class="hero-socials">
+                        <!-- Add your GitHub and LinkedIn links here -->
                     </div>
+
                 </div>
-            </div>
-        </div>
-    </section>
 
-    <!-- Contact Section -->
-    <section id="contact" class="contact">
-        <p class="section-subtitle">Let's Connect</p>
-        <h2 class="section-title">Contact Me</h2>
 
-        <div class="contact-grid">
-            <!-- Left Info column -->
-            <div class="contact-info">
-                <h3>Get In Touch</h3>
-                <p class="contact-desc">Feel free to reach out to me for internship positions, project collaborations, or general questions about my skills.</p>
+                <div class="hero-visual">
 
-                <div class="contact-details">
-                    <div class="contact-detail-card">
-                        <div class="contact-icon">📧</div>
-                        <div class="contact-text">
-                            <h4>Email</h4>
-                            <a href="mailto:nandhinithambidurai27@gmail.com">nandhinithambidurai27@gmail.com</a>
-                        </div>
+                    <div class="profile-frame">
+
+                        <img src="images/profile.jpeg"
+                             alt="Portrait of Nandhini"
+                             class="profile-image"
+                             onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
+
+                        <div class="profile-fallback">NT</div>
+
                     </div>
 
-                    <div class="contact-detail-card">
-                        <div class="contact-icon">📞</div>
-                        <div class="contact-text">
-                            <h4>Phone</h4>
-                            <a href="tel:num"></a>
-                        </div>
-                    </div>
-
-                    <div class="contact-detail-card">
-                        <div class="contact-icon">📍</div>
-                        <div class="contact-text">
-                            <h4>Location</h4>
-                            <p>Mayiladuthurai, Tamil Nadu, India</p>
-                        </div>
-                    </div>
                 </div>
+
             </div>
 
-            <!-- Right Message form -->
-            <div class="contact-form-container">
-                <form id="contact-form" class="contact-form">
-                    <div class="form-group">
-                        <input type="text" id="form-name" required placeholder=" ">
-                        <label for="form-name">Your Name</label>
-                    </div>
+            <a class="scroll-cue" href="#about">
+                SCROLL TO EXPLORE ↓
+            </a>
 
-                    <div class="form-group">
-                        <input type="email" id="form-email" required placeholder=" ">
-                        <label for="form-email">Email Address</label>
-                    </div>
+        </section>
 
-                    <div class="form-group">
-                        <textarea id="form-message" required placeholder=" " rows="5"></textarea>
-                        <label for="form-message">Write Message</label>
-                    </div>
 
-                    <button type="submit" class="btn submit-btn">
-                        <span>Send Message</span>
-                        <svg class="btn-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M1 8h14M9 2l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                    </button>
-                </form>
-            </div>
-        </div>
-    </section>
+        <!-- ABOUT SECTION -->
 
-    <!-- Footer -->
-    <footer>
-        <div class="footer-container">
-            <p>© 2026 Nandhini T. All Rights Reserved.</p>
-            <div class="footer-links">
-                <a href="#home">Home</a>
-                <a href="#about">About</a>
-                <a href="#skills">Skills</a>
-                <a href="#contact">Contact</a>
-            </div>
-        </div>
-    </footer>
+        <section class="section" id="about">
 
-    <!-- Resume Modal -->
-    <div id="resume-modal" class="resume-modal" role="dialog" aria-modal="true" aria-labelledby="resume-title">
-        <div class="resume-modal-overlay"></div>
-        <div class="resume-modal-container">
-            <div class="resume-modal-header">
-                <h3 id="resume-title">Curriculum Vitae</h3>
-                <div class="resume-actions">
-                    <button id="print-resume-btn" class="btn resume-action-btn">
-                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 4px; vertical-align: middle;"><path d="M6 9V2h12v7M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2m-12 0v5h12v-5"></path></svg>
-                        <span>Print / Save PDF</span>
-                    </button>
-                    <button id="close-resume-btn" class="btn second-btn resume-close-btn" aria-label="Close resume">✕</button>
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <p class="section-kicker">A LITTLE ABOUT ME</p>
+
+                    <h2>Curious mind.
+                        <span>Practical builder.</span>
+                    </h2>
+
                 </div>
+
+
+                <div class="about-layout">
+
+                    <div class="about-copy">
+
+                        <p>
+                            I'm Nandhini T, a Bachelor of Computer Applications (BCA) 
+                            graduate from A.V.C. College (Autonomous), 
+                            with a strong interest in Python Full Stack Development.      
+                        </p>
+
+                        <p>
+                           I have hands-on experience in developing web applications 
+                           using Python, Django, frontend technologies, and databases 
+                           such as PostgreSQL and MySQL. I enjoy creating responsive user interfaces, 
+                           developing practical solutions, and exploring new technologies.
+                        </p>
+
+                        <p>
+                            I am a quick learner with a passion for problem-solving 
+                            and continuous improvement. 
+                            I look forward to beginning my career as a developer, 
+                            contributing to meaningful projects, and growing as a software professional.
+                        </p>
+
+                    </div>
+
+
+                    <div class="about-highlights">
+
+                        <article class="highlight-card">
+
+                            <span class="highlight-number">01</span>
+
+                            <h3>Technical Problem Solving</h3>
+
+                            <p>
+                                Applying logical thinking and analytical skills 
+                                to identify challenges, troubleshoot issues, 
+                                and develop efficient solutions through programming and technology.
+                            </p>
+
+                        </article>
+
+
+                        <article class="highlight-card">
+
+                            <span class="highlight-number">02</span>
+
+                            <h3>Adaptability & Growth</h3>
+
+                            <p>
+                                Quick to adapt to new technologies, eager to learn, 
+                                and committed to continuously improving technical skills 
+                                while contributing to team goals and project success.
+                            </p>
+
+                        </article>
+
+                    </div>
+
+                </div>
+
             </div>
-            <div class="resume-modal-content" id="resume-content-print">
-                <div class="resume-sheet">
-                    <div class="resume-header">
-                        <div class="resume-name-section">
-                            <h1>Nandhini T</h1>
-                            <p class="resume-subtitle">Full Stack Python Developer & BCA Student</p>
+
+        </section>
+
+
+        <!-- EDUCATION SECTION -->
+
+        <section class="section section-soft" id="education">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <p class="section-kicker">MY ACADEMIC BACKGROUND</p>
+
+                    <h2>Education</h2>
+
+                </div>
+
+
+                <div class="education-list">
+
+                    <article class="education-card">
+
+                        <div class="education-year">2023 – 2026</div>
+
+                        <div class="education-details">
+
+                            <h3>Bachelor of Computer Applications (BCA)</h3>
+
+                            <p>A.V.C. College (Autonomous)</p>
+
                         </div>
-                        <div class="resume-contact-info">
-                            <div class="resume-contact-item">
-                                <span class="resume-icon">📧</span>
-                                <a href="mailto:nandhinithambidurai27@gmail.com">nandhinithambidurai27@gmail.com</a>
+
+                        <span class="education-score">79%</span>
+
+                    </article>
+
+
+                    <article class="education-card">
+
+                        <div class="education-year">2022 – 2023</div>
+
+                        <div class="education-details">
+
+                            <h3>Higher Secondary Certificate (HSC)</h3>
+
+                            <p>Kalaimahal Matric Hr. Sec. School</p>
+
+                        </div>
+
+                        <span class="education-score">80%</span>
+
+                    </article>
+
+
+                    <article class="education-card">
+
+                        <div class="education-year">2020 – 2021</div>
+
+                        <div class="education-details">
+
+                            <h3>SSLC</h3>
+
+                            <p>Kalaimahal Matric Hr. Sec. School</p>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- TECHNICAL SKILLS -->
+
+        <!-- TECHNICAL SKILLS -->
+
+        <section class="section" id="skills">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <p class="section-kicker">TOOLS I WORK WITH</p>
+
+                    <h2>Technical Skills</h2>
+
+                    <p class="section-intro">
+                        Technologies I use and continue to strengthen
+                        through practice.
+                    </p>
+
+                </div>
+
+
+                <div class="skills-grid">
+
+
+                    <!-- PROGRAMMING -->
+
+                    <article class="skill-card">
+
+                        <h3>Programming</h3>
+
+                        <div class="skill-icons">
+
+                            <div class="skill-item">
+                                <img src="https://cdn.simpleicons.org/python/3776AB" alt="Python">
+                                <span>Python</span>
                             </div>
-                            <div class="resume-contact-item">
-                                <span class="resume-icon">📞</span>
-                                <a href="tel:"></a>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- FRONTEND DEVELOPMENT -->
+
+                    <article class="skill-card">
+
+                        <h3>Frontend Development</h3>
+
+                        <div class="skill-icons">
+
+                            <div class="skill-item">
+                                <img src="https://cdn.simpleicons.org/html5/E34F26" alt="HTML5">
+                                <span>HTML5</span>
                             </div>
-                            <div class="resume-contact-item">
-                                <span class="resume-icon">📍</span>
-                                <span>Mayiladuthurai, TN, India</span>
+
+                            <div class="skill-item">
+                                <img src="https://cdn.simpleicons.org/css/1572B6" alt="CSS3">
+                                <span>CSS3</span>
+                            </div>
+
+                            <div class="skill-item">
+                                <img src="https://cdn.simpleicons.org/javascript/F7DF1E" alt="JavaScript">
+                                <span>JavaScript</span>
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- BACKEND DEVELOPMENT -->
+
+                    <article class="skill-card">
+
+                        <h3>Backend Development</h3>
+
+                        <div class="skill-icons">
+
+                            <div class="skill-item">
+                                <img src="https://cdn.simpleicons.org/django/092E20" alt="Django">
+                                <span>Django</span>
+                            </div>
+
+                            <div class="skill-item">
+                                <img src="https://cdn.simpleicons.org/flask/000000" alt="Flask">
+                                <span>Flask</span>
                             </div>
                         </div>
-                    </div>
-                    
-                    <div class="resume-body">
-                        <div class="resume-left-col">
-                            <div class="resume-section">
-                                <h3 class="resume-sec-title">Education</h3>
-                                <div class="resume-edu-item">
-                                    <h4>Bachelor of Computer Applications</h4>
-                                    <p class="resume-institution">A.V.C. College (Autonomous)</p>
-                                    <p class="resume-date">2023 – 2026</p>
+
+                    </article>
+
+
+                    <!-- DATABASE -->
+
+                    <article class="skill-card">
+
+                        <h3>Database</h3>
+
+                        <div class="skill-icons">
+
+                            <div class="skill-item">
+                                <img src="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6/svgs/solid/database.svg" alt="SQL">
+                                <span>SQL</span>
+                            </div>
+
+                            <div class="skill-item">
+                                <img src="https://cdn.simpleicons.org/mysql/4479A1" alt="MySQL">
+                                <span>MySQL</span>
+                            </div>
+
+                            <div class="skill-item">
+                                <img src="https://cdn.simpleicons.org/postgresql/4169E1" alt="PostgreSQL">
+                                <span>PostgreSQL</span>
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- TOOLS -->
+
+                    <article class="skill-card">
+
+                        <h3>Tools</h3>
+
+                        <div class="skill-icons">
+
+                            <div class="skill-item">
+                                <img src="https://cdn.simpleicons.org/git/F05032" alt="Git">
+                                <br><span>Git</span>
+                            </div>
+                            <br><br>
+                            <div class="skill-item">
+                                <img src="https://cdn.simpleicons.org/github/181717" alt="GitHub">
+                                <br><span>GitHub</span>
+                            </div>
+                            <br><br>
+                            <div class="skill-item">
+                                <img src="data:image/jpeg;base64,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" alt="VS Code">
+                                <br><span>VS Code</span>
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- PROJECTS SECTION -->
+
+        <section class="section section-soft" id="projects">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <p class="section-kicker">SOME THINGS I'VE BUILT</p>
+
+                    <h2>Featured Projects</h2>
+
+                    <p class="section-intro">
+                        Real-world applications built with modern technologies, 
+                        focusing on practical problem-solving and user-friendly experiences.
+                    </p>
+
+                </div>
+
+
+                <div class="projects-grid">
+
+
+                    <!-- PROJECT 1 -->
+
+                    <article class="project-card">
+
+                        <div class="project-topline">
+
+                            <span class="project-index">
+                                01 / FULL STACK WEB APPLICATION
+                            </span>
+
+                            <span class="project-symbol"></span>
+
+                        </div>
+
+
+                        <div class="project-visual expense-visual">
+
+                            <div class="mock-window">
+
+                                <div class="mock-window-bar">
+                                    <i></i>
+                                    <i></i>
+                                    <i></i>
                                 </div>
-                                <div class="resume-edu-item">
-                                    <h4>Higher Secondary Certificate (HSC)</h4>
-                                    <p class="resume-institution">Kalaimahal Metric School</p>
-                                    <p class="resume-date">2022 – 2023 | Score: 80%</p>
-                                </div>
-                                <div class="resume-edu-item">
-                                    <h4>SSLC</h4>
-                                    <p class="resume-institution">Kalaimahal Metric School</p>
-                                    <p class="resume-date">2020 – 2021</p>
-                                </div>
-                            </div>
 
-                            <div class="resume-section">
-                                <h3 class="resume-sec-title">Technical Skills</h3>
-                                <div class="resume-skills-group">
-                                    <h4>Languages</h4>
-                                    <p>Python, Java, C, SQL</p>
-                                </div>
-                                <div class="resume-skills-group">
-                                    <h4>Databases</h4>
-                                    <p>MySQL</p>
-                                </div>
-                                <div class="resume-skills-group">
-                                    <h4>Operating Systems</h4>
-                                    <p>Ubuntu Linux, Windows</p>
-                                </div>
-                            </div>
+                                <div class="mock-dashboard">
 
-                            <div class="resume-section">
-                                <h3 class="resume-sec-title">Languages</h3>
-                                <p><strong>Tamil</strong> (Native)</p>
-                                <p><strong>English</strong> (Professional)</p>
-                            </div>
-                        </div>
+                                    <div class="mock-side"></div>
 
-                        <div class="resume-right-col">
-                            <div class="resume-section">
-                                <h3 class="resume-sec-title">Professional Summary</h3>
-                                <p>Motivated Computer Applications student and Full Stack Python Developer trainee. Passionate about designing robust databases, building interactive web frontends, and writing scalable backend logic. Eager to leverage programming expertise and strong database foundations in a software engineering role.</p>
-                            </div>
+                                    <div class="mock-content">
+                                        <div class="mock-chart"></div>
 
-                            <div class="resume-section">
-                                <h3 class="resume-sec-title">Internship Experience</h3>
-                                <div class="resume-exp-item">
-                                    <div class="resume-exp-header">
-                                        <h4>Java Developer Intern</h4>
-                                        <span class="resume-date">Integrity Solutions</span>
+                                        <div class="mock-stats">
+                                            <i></i>
+                                            <i></i>
+                                            <i></i>
+                                        </div>
                                     </div>
-                                    <p class="resume-exp-role">Backend & Database Integration</p>
-                                    <ul class="resume-bullets">
-                                        <li>Designed relational database schemas and wrote optimized SQL queries in MySQL.</li>
-                                        <li>Successfully integrated Java backend systems with MySQL databases using JDBC.</li>
-                                        <li>Architected and built a mini Employee Record Management System.</li>
-                                        <li>Tested, debugged, and documented system workflows.</li>
-                                    </ul>
+
                                 </div>
+
                             </div>
 
-                            <div class="resume-section">
-                                <h3 class="resume-sec-title">Selected Projects</h3>
-                                <div class="resume-proj-item">
-                                    <h4>Employee Record Management</h4>
-                                    <p class="resume-proj-tech">Java + SQL</p>
-                                    <p>Designed a local Java application using JDBC connection wrappers to carry out CRUD operations on MySQL databases. Includes a secure terminal UI.</p>
-                                </div>
-                                <div class="resume-proj-item">
-                                    <h4>CLI File Organizer & Parser</h4>
-                                    <p class="resume-proj-tech">Python Utility</p>
-                                    <p>Created an automated script in Python that classifies system files by mime-type and parses log data to output structured CSV summaries.</p>
-                                </div>
-                                <div class="resume-proj-item">
-                                    <h4>SQL Schema Architect</h4>
-                                    <p class="resume-proj-tech">Database Design</p>
-                                    <p>Designed database scripts containing complex table joins, constraints, triggers, and indices inside MySQL, optimized for quick application performance.</p>
-                                </div>
-                            </div>
                         </div>
-                    </div>
+
+
+                        <h3>Personal Expense Tracker</h3>
+
+                        <p>
+                            A web application to manage personal income and
+                            expenses, organize transactions, and view spending
+                            summaries through a dashboard.
+                        </p>
+
+
+                        <div class="project-tech">
+                            <span>Python</span>
+                            <span>Django</span>
+                            <span>PostgreSQL</span>
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+
+
+                        <div class="project-actions">
+
+                            <a href="https://personal-expense-tracker-0hzl.onrender.com"
+                               target="_blank"
+                               rel="noopener noreferrer">
+                                Live Demo ↗
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- PROJECT 2 -->
+
+                    <article class="project-card">
+
+                        <div class="project-topline">
+
+                            <span class="project-index">
+                                02 / INTERACTIVE WEB APPLICATION
+                            </span>
+
+                            <span class="project-symbol"></span>
+
+                        </div>
+
+
+                        <div class="project-visual zenflow-visual">
+
+                            <div class="zen-orbit orbit-a"></div>
+
+                            <div class="zen-orbit orbit-b"></div>
+
+                            <div class="zen-core">
+                                Breathe
+                                <small>in · out</small>
+                            </div>
+
+                        </div>
+
+
+                        <h3>ZenFlow</h3>
+
+                        <p>
+                            An interactive soundscape and breathing pacer
+                            designed to create a calm experience with simple
+                            visual guidance and audio interactions.
+                        </p>
+
+
+                        <div class="project-tech">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+
+
+                        <div class="project-actions">
+                            <a href="https://nandhini-tp.github.io/ZenFlow/"
+                            target="_blank" rel="noopener noreferrer">
+                                Live Demo ↗
+                            </a>
+                        </div>
+
+                    </article>
+
                 </div>
+
             </div>
+
+        </section>
+
+
+
+        <!-- CONTACT SECTION -->
+
+        <section class="section contact-section" id="contact">
+
+            <div class="container">
+
+                <div class="contact-panel">
+
+                    <!-- LEFT SIDE -->
+
+                    <div class="contact-copy">
+
+                        <p class="section-kicker">HAVE AN OPPORTUNITY?</p>
+                        
+                        <h2>
+                            Let's build
+                            <br>
+                            <span>something meaningful.</span>
+                        </h2>
+
+                        <p>
+                            I'm always open to new opportunities, professional connections, and exciting projects.
+                            If you're looking for someone passionate about building web applications
+                            and exploring innovative solutions, feel free to get in touch!
+                        </p>
+                        
+                    </div>
+
+
+                    <!-- RIGHT SIDE -->
+
+                    <div class="contact-details">
+
+                        <!-- EMAIL -->
+
+                        <div class="contact-item">
+
+                            <h3>Email</h3>
+
+                            <p>nandhinithambidurai27@gmail.com</p>
+
+                            <a href="mailto:nandhinithambidurai27@gmail.com" target="_blank"
+                            rel="noopener noreferrer">
+                                Send Me an Email ↗
+                            </a>
+
+                        </div>
+
+
+                        <!-- LOCATION -->
+
+                        <div class="contact-item">
+
+                            <h3>Location</h3>
+
+                            <p>Coimbatore, Tamil Nadu, India</p>
+
+                        </div>
+
+
+                        <!-- LINKEDIN -->
+
+                        <div class="contact-item">
+
+                            <h3>LinkedIn</h3>
+
+                            <a href="https://www.linkedin.com/in/nandhini-thambidurai"
+                            target="_blank"
+                            rel="noopener noreferrer">
+                                View LinkedIn Profile ↗
+                            </a>
+
+                        </div>
+
+
+                        <!-- GITHUB -->
+
+                        <div class="contact-item">
+
+                            <h3>GitHub</h3>
+
+                            <a href="https://github.com/nandhini-TP"
+                            target="_blank"
+                            rel="noopener noreferrer">
+                                Explore My Repositories ↗
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="site-footer">
+
+        <div class="container footer-content">
+
+            
+
+            <p>Designed & built by Nandhini T. © 2026</p>
+
+            <a href="#home" class="back-to-top">
+                Back to top ↑
+            </a>
+
         </div>
-    </div>
+
+    </footer>
 
 </body>
 </html>
